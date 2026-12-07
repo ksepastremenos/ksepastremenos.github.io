@@ -29,5 +29,5 @@ bundle exec jekyll serve   # http://localhost:4000
 - `_includes/blocks.html` – renders a project's content blocks
 - `_plugins/site.rb` – generates `/en/…` and `/el/…` project pages, reads image/video sizes at build time
 - `assets/js/site.js` – scroll position, clipboard, CV sections; `assets/js/lightbox.js` – image viewer
-- `aframe/`, `restoration_app/`, `contest/`, `nutriafmvdocs/` – standalone pages, copied as they are
+- `aframe/`, `restoration_app/`, `contest/` – standalone pages, copied as they are
 - Old links (`/?page=p_zagori&lang=gr`) are redirected by a script in `_layouts/default.html`

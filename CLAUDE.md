@@ -56,4 +56,4 @@ The previous site used `/?page=<id>&lang=en|gr` (e.g. `p_zagori`). A script that
 
 ## Standalone folders
 
-`aframe/`, `restoration_app/`, `contest/`, `nutriafmvdocs/` are independent static pages, copied through untouched. They don't use the layout or CMS.
+`aframe/`, `restoration_app/` and `contest/` are independent static pages, copied through untouched. They don't use the layout or CMS.
